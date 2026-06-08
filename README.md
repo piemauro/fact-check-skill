@@ -1,3 +1,7 @@
+> **Atribuição / Attribution:** Mirror do trabalho original de **Petar Teodosiev** ([@petar-nauka](https://github.com/petar-nauka)). Projeto original: [petar-nauka/fact-check](https://github.com/petar-nauka/fact-check-skill), licença MIT. Todo o crédito autoral é dele — este repositório apenas mantém disponível na conta [@piemauro](https://github.com/piemauro), com a LICENSE original e o histórico de commits preservados.
+
+---
+
 # Fact-Check Skill for Claude and Codex
 
 Advanced semi-automated fact-checking, disinformation detection, and media literacy skill for Claude Code and Claude.ai.
